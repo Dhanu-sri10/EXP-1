@@ -72,13 +72,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-<img width="962" height="525" alt="Screenshot 2026-12-05 225930" src="https://github.com/user-attachments/assets/f12689f7-d8dc-412f-bdc5-a3fd900d94fb" />
+<img width="950" height="554" alt="Screenshot 2026-12-05 230312" src="https://github.com/user-attachments/assets/df560693-5144-42ba-a127-528c3c3e6499" />
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-<img width="1433" height="556" alt="Screenshot 2026-12-05 224221" src="https://github.com/user-attachments/assets/830f4857-fd64-4a7d-870b-7cb8797336c0" />
+<img width="1417" height="569" alt="Screenshot 2026-12-05 230404" src="https://github.com/user-attachments/assets/c9c2807b-22d6-440a-8901-cddf7ee90520" />
+
 
 
 
