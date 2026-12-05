@@ -107,7 +107,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S.No. | Branch | Resistance | Current |
 |---|---|---|---|
-| 1 | Incoming current (through R1) | 30 ohms | -1.58 A |
+| 1 | Incoming current (through R1) | 30 ohms | 1.58 A |
 | 2 | Through R2 | 50 ohms | 1.05 A |
 | 3 | Through R3 | 100 ohms | 0.53 A |
 | | Total outgoing current | | 1.58 A |
