@@ -2,7 +2,7 @@
 
 | **Name:** |DHANUSRI B| **Reg. No.:** |212226040108|
 |---|---|---|---|
-| **Date:** |09/09/26| **Batch / Section:** |26ODJ102|
+| **Date:** |02/12/2026| **Batch / Section:** |26ODJ102|
 
 ---
 
